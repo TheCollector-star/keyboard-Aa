@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "code": "ro",
+ "name": "Română",
+ "voice": "ro-RO",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ă â",
+  "i": "î",
+  "s": "ș",
+  "t": "ț"
+ }
+}

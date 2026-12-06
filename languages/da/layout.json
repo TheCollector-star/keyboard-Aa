@@ -1,0 +1,17 @@
+{
+ "version": 1,
+ "code": "da",
+ "name": "Dansk",
+ "voice": "da-DK",
+ "script": "latin",
+ "rows": [
+  "qwertyuiopå",
+  "asdfghjklæø",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ä",
+  "e": "é",
+  "o": "ö"
+ }
+}

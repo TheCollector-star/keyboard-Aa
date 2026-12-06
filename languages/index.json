@@ -1,0 +1,59 @@
+{
+ "version": 1,
+ "languages": [
+  {
+   "code": "es",
+   "name": "Español",
+   "words": 45000,
+   "kb": 413
+  },
+  {
+   "code": "it",
+   "name": "Italiano",
+   "words": 45000,
+   "kb": 417
+  },
+  {
+   "code": "pt",
+   "name": "Português",
+   "words": 45000,
+   "kb": 409
+  },
+  {
+   "code": "pl",
+   "name": "Polski",
+   "words": 45000,
+   "kb": 417
+  },
+  {
+   "code": "nl",
+   "name": "Nederlands",
+   "words": 45000,
+   "kb": 429
+  },
+  {
+   "code": "cs",
+   "name": "Čeština",
+   "words": 45000,
+   "kb": 405
+  },
+  {
+   "code": "da",
+   "name": "Dansk",
+   "words": 45000,
+   "kb": 421
+  },
+  {
+   "code": "ro",
+   "name": "Română",
+   "words": 45000,
+   "kb": 403
+  },
+  {
+   "code": "uk",
+   "name": "Українська",
+   "words": 45000,
+   "kb": 713
+  }
+ ]
+}

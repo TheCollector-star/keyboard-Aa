@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "code": "nl",
+ "name": "Nederlands",
+ "voice": "nl-NL",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ä á",
+  "e": "é ë",
+  "i": "ï í",
+  "o": "ö ó",
+  "u": "ü ú"
+ }
+}

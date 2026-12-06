@@ -1,0 +1,22 @@
+{
+ "version": 1,
+ "code": "pl",
+ "name": "Polski",
+ "voice": "pl-PL",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ą",
+  "c": "ć",
+  "e": "ę",
+  "l": "ł",
+  "n": "ń",
+  "o": "ó",
+  "s": "ś",
+  "z": "ż ź"
+ }
+}
