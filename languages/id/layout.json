@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "code": "id",
+ "name": "Bahasa Indonesia",
+ "voice": "id-ID",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {}
+}

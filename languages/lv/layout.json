@@ -1,0 +1,25 @@
+{
+ "version": 1,
+ "code": "lv",
+ "name": "Latviešu",
+ "voice": "lv-LV",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ā",
+  "c": "č",
+  "e": "ē",
+  "g": "ģ",
+  "i": "ī",
+  "k": "ķ",
+  "l": "ļ",
+  "n": "ņ",
+  "s": "š",
+  "u": "ū",
+  "z": "ž"
+ }
+}

@@ -1,0 +1,20 @@
+{
+ "version": 1,
+ "code": "pt",
+ "name": "Português",
+ "voice": "pt-BR",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "á à â ã",
+  "e": "é ê",
+  "i": "í",
+  "o": "ó ô õ",
+  "u": "ú",
+  "c": "ç"
+ }
+}

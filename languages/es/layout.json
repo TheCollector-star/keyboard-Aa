@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "code": "es",
+ "name": "Español",
+ "voice": "es-ES",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjklñ",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "á",
+  "e": "é",
+  "i": "í",
+  "o": "ó",
+  "u": "ú ü"
+ }
+}

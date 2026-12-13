@@ -1,0 +1,18 @@
+{
+ "version": 1,
+ "code": "hr",
+ "name": "Hrvatski",
+ "voice": "hr-HR",
+ "script": "latin",
+ "rows": [
+  "qwertzuiop",
+  "asdfghjkl",
+  "yxcvbnm"
+ ],
+ "accents": {
+  "c": "č ć",
+  "d": "đ",
+  "s": "š",
+  "z": "ž"
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "code": "sv",
+ "name": "Svenska",
+ "voice": "sv-SE",
+ "script": "latin",
+ "rows": [
+  "qwertyuiopå",
+  "asdfghjklöä",
+  "zxcvbnm"
+ ],
+ "accents": {}
+}

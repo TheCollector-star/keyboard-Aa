@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "code": "tr",
+ "name": "Türkçe",
+ "voice": "tr-TR",
+ "script": "latin",
+ "rows": [
+  "qwertyuiopı",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "g": "ğ",
+  "s": "ş",
+  "o": "ö",
+  "u": "ü",
+  "c": "ç"
+ }
+}

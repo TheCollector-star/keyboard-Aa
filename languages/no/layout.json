@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "code": "no",
+ "name": "Norsk",
+ "voice": "nb-NO",
+ "script": "latin",
+ "rows": [
+  "qwertyuiopå",
+  "asdfghjklæø",
+  "zxcvbnm"
+ ],
+ "accents": {}
+}
