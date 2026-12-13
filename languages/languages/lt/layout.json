@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "code": "lt",
+ "name": "Lietuvių",
+ "voice": "lt-LT",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "ą",
+  "c": "č",
+  "e": "ę ė",
+  "i": "į",
+  "s": "š",
+  "u": "ų ū",
+  "z": "ž"
+ }
+}

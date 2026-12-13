@@ -1,0 +1,13 @@
+{
+ "version": 1,
+ "code": "fi",
+ "name": "Suomi",
+ "voice": "fi-FI",
+ "script": "latin",
+ "rows": [
+  "qwertyuiopå",
+  "asdfghjklöä",
+  "zxcvbnm"
+ ],
+ "accents": {}
+}

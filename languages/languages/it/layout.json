@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "code": "it",
+ "name": "Italiano",
+ "voice": "it-IT",
+ "script": "latin",
+ "rows": [
+  "qwertyuiop",
+  "asdfghjkl",
+  "zxcvbnm"
+ ],
+ "accents": {
+  "a": "à",
+  "e": "è é",
+  "i": "ì",
+  "o": "ò",
+  "u": "ù"
+ }
+}
